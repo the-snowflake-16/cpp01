@@ -1,0 +1,18 @@
+#include <string>
+#include <iostream>
+int main()
+{
+    std::string myString = "HI THIS IS BRAIN";
+    std::string* stringPTR = &myString;
+    std::string &stringREF = myString;
+    // memory adress
+    std::cout << &myString << std::endl;
+    std::cout << stringPTR << std::endl;
+    std::cout << &stringREF << std::endl;
+   
+    // value 
+
+    std::cout << myString << std::endl;
+    std::cout << *stringPTR << std::endl;
+    std::cout << stringREF << std::endl;
+}
